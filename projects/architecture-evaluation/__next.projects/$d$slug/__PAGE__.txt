@@ -1,0 +1,84 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3m1ey3ae31zl2.js"
+3:I[22016,["$2"],""]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+12:"ViewportBoundary"
+13:I[97367,["$2"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$2"],"$14"]
+16:"$Sreact.suspense"
+:HL["/_next/static/chunks/313kcbhb40tox.css","style"]
+:HL["/lslogo.svg","image"]
+:HL["https://res.cloudinary.com/dqpeytg0n/image/upload/v1798573254/arch_ai_bce491e2c1.png","image",{"fetchPriority":"high"}]
+7:X
+a:X
+a:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","className":"container","children":[["$","header",null,{"className":"project-intro has-cover","children":[["$","div",null,{"className":"project-intro-copy","children":[["$","p",null,{"className":"eyebrow font-mono","children":["Selected work · ","Loadstar Tech"]}],["$","h1",null,{"className":"font-serif","children":"Architecture Evaluation"}],["$","p",null,{"className":"article-description","children":"Architecture evaluation of an existing web application composed of a frontend, backend API, and database. The objective was to assess the overall software quality, identify architectural weaknesses and performance bottlenecks, and define improvement strategies to enhance application efficiency while reducing operational and maintenance costs."}]]}],["$","figure",null,{"className":"project-cover","children":["$","img",null,{"src":"https://res.cloudinary.com/dqpeytg0n/image/upload/v1798573254/arch_ai_bce491e2c1.png","alt":"Cover image for Architecture Evaluation","fetchPriority":"high","decoding":"async"}]}]]}],["$","div",null,{"className":"detail-layout","children":[["$","article",null,{"className":"prose","children":"$Le"}],"$Lf"]}]]}],null,"$L10"]}],"p":"$@11","v":null,"s":"$7"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"architecture-evaluation","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$a","s":"$7"},"c":"$Qd"}]]
+8:[["children",{"s":"projects","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@9","v":"$a","s":"$7"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/313kcbhb40tox.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en-CA","className":"bg-background","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"WggDGG_variable z61v7q_variable font-sans","children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"header-inner","children":[["$","$L3",null,{"aria-label":"Loadstar Tech home","className":"brand","href":"/","children":["$","img",null,{"src":"/lslogo.svg","alt":"Loadstar Tech","className":"brand-logo"}]}],["$","nav",null,{"aria-label":"Main navigation","className":"primary-nav","children":[[["$","$L3","/",{"href":"/","children":"Home"}],["$","$L3","/about",{"href":"/about","children":"About"}],["$","$L3","/service-view",{"href":"/service-view","children":"Services"}],["$","$L3","/portfolio",{"href":"/portfolio","children":"Portfolio"}],["$","$L3","/blog",{"href":"/blog","children":"Blog"}]],["$","$L3",null,{"className":"nav-contact","href":"/contact","children":["Let's talk ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}]}],["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"footer-inner","children":[["$","p",null,{"children":["© ",2026," Loadstar Tech · Canada"]}],["$","nav",null,{"aria-label":"Footer navigation","className":"footer-links","children":[["$","$L3",null,{"href":"/portfolio","children":"Selected work"}],["$","$L3",null,{"href":"/blog","children":"Blog"}],["$","$L3",null,{"href":"/contact","children":"Contact"}]]}]]}]}]]}]}]]}],"p":"$@6","v":null,"s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f8f7"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Architecture Evaluation — Loadstar Tech"}],["$","meta","1",{"name":"description","content":"Architecture evaluation of an existing web application composed of a frontend, backend API, and database. The objective was to assess the overall software quality, identify architectural weaknesses and performance bottlenecks, and define improvement strategies to enhance application efficiency while reducing operational and maintenance costs."}],["$","meta","2",{"name":"application-name","content":"Loadstar Tech"}],["$","meta","3",{"property":"og:title","content":"Loadstar Tech — Thoughtful digital products, built to last"}],["$","meta","4",{"property":"og:description","content":"Independent full-stack web and mobile development for teams building useful digital products."}],["$","meta","5",{"property":"og:site_name","content":"Loadstar Tech"}],["$","meta","6",{"property":"og:locale","content":"en_CA"}],["$","meta","7",{"property":"og:image","content":"https://www.loadstartech.com/images/business-home.png"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],"$L17","$L18","$L19"]}]}],null]}],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}},"u":"$@1c","b":"FA50UmrNcDpU4vZwH15IC"}
+1e:I[97367,["$2"],"OutletBoundary"]
+1d:T83a,<h2>Challenges</h2>
+<p>The application architecture presented several potential challenges:</p>
+<ul>
+<li>Frontend performance and inefficient API communication.</li>
+<li>Backend processing inefficiencies and API response times.</li>
+<li>Database query performance and resource utilization.</li>
+<li>Architectural complexity and technical debt.</li>
+<li>Limited availability, scalability, maintainability, and observability.</li>
+<li>Infrastructure and operational cost optimization.</li>
+</ul>
+<h2>Approach &amp; Solutions</h2>
+<p>Conducted a structured architecture assessment covering three main layers:</p>
+<ul>
+<li>Frontend: Evaluated UI performance, component structure, rendering, and API communication.</li>
+<li>Backend API: Assessed API design, business logic, processing efficiency, and scalability.</li>
+<li>Database: Analyzed data models, query performance, indexing, and connection management.</li>
+<li>Defined architectural improvements focused on modularity, performance optimization, code quality, efficient resource utilization, and infrastructure cost reduction.</li>
+</ul>
+<h2>Key Deliverables</h2>
+<ul>
+<li>Existing architecture assessment (AS-IS).</li>
+<li>Software quality and technical debt analysis.</li>
+<li>Performance bottleneck identification.</li>
+<li>Frontend, backend, and database optimization recommendations.</li>
+<li>Target architecture proposal (TO-BE).</li>
+<li>Cost optimization strategy.</li>
+<li>Prioritized technical improvement roadmap.</li>
+</ul>
+<h2>Expected Business Value</h2>
+<ul>
+<li>Improved application performance and responsiveness.</li>
+<li>Increased software quality and maintainability.</li>
+<li>Better scalability and reliability.</li>
+<li>Reduced infrastructure and operational costs.</li>
+<li>More efficient development and maintenance processes.</li>
+</ul>
+<h2>Technologies &amp; Expertise</h2>
+<p>Software Architecture</p>
+<ul>
+<li>Frontend Engineering</li>
+<li>Backend API</li>
+<li>Database Optimization</li>
+<li>Performance Analysis</li>
+<li>Technical Debt Assessment</li>
+<li>Quality Engineering</li>
+<li>Infrastructure Optimization</li>
+</ul>
+e:["$","div",null,{"className":"v0-cms-content","dangerouslySetInnerHTML":{"__html":"$1d"}}]
+f:["$","div",null,{"className":"about-sidebar","children":["$undefined",["$","aside",null,{"aria-label":"Project details","className":"detail-aside","children":[null,["$","$L3",null,{"className":"text-link","href":"/portfolio","children":"← Back to selected work"}]]}]]}]
+10:["$","$L1e",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+17:["$","meta","10",{"name":"twitter:title","content":"Loadstar Tech — Thoughtful digital products, built to last"}]
+18:["$","meta","11",{"name":"twitter:description","content":"Independent full-stack web and mobile development for teams building useful digital products."}]
+19:["$","meta","12",{"name":"twitter:image","content":"https://www.loadstartech.com/images/business-home.png"}]
+1a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+7:300
+1f:null
+1c:true
+7:C
+c:"$undefined"
+9:"$undefined"
+6:"$undefined"
+1b:"$undefined"
+11:"$undefined"

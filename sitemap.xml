@@ -1,42 +1,47 @@
-<urlset
-    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
-    http://www.w3.org/1999/xhtml http://www.w3.org/2002/08/xhtml/xhtml1-strict.xsd"
-    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-    xmlns:xhtml="http://www.w3.org/1999/xhtml"   
->
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-  <loc>https://www.loadstartech.com/</loc>
-  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.loadstartech.com/fr/"/>
+<loc>https://www.loadstartech.com</loc>
+<changefreq>monthly</changefreq>
+<priority>1</priority>
 </url>
 <url>
-  <loc>https://www.loadstartech.com/fr/</loc>
-  <lastmod>2022-11-09T23:26:56+00:00</lastmod>
-  <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.loadstartech.com/"/>
-</url>
-
-<url>
-  <loc>https://www.loadstartech.com/about/</loc>
-  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.loadstartech.com/fr/about/"/>
+<loc>https://www.loadstartech.com/portfolio</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
 </url>
 <url>
-  <loc>https://www.loadstartech.com/fr/about/</loc>
-  <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.loadstartech.com/about/"/>
+<loc>https://www.loadstartech.com/about</loc>
+<changefreq>yearly</changefreq>
+<priority>0.6</priority>
 </url>
 <url>
-  <loc>https://www.loadstartech.com/portfolio/</loc>
-  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.loadstartech.com/fr/portfolio/"/>
+<loc>https://www.loadstartech.com/blog</loc>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
 </url>
 <url>
-  <loc>https://www.loadstartech.com/fr/portfolio/</loc>
-  <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.loadstartech.com/portfolio/"/>
+<loc>https://www.loadstartech.com/projects/clever-task</loc>
+<lastmod>2026-12-28T00:00:00.000Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://www.loadstartech.com/lab/</loc>
-  <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.loadstartech.com/fr/lab/"/>
+<loc>https://www.loadstartech.com/projects/architecture-evaluation</loc>
+<lastmod>2026-12-29T00:00:00.000Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>https://www.loadstartech.com/fr/lab/</loc>
-  <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.loadstartech.com/lab/"/>
+<loc>https://www.loadstartech.com/projects/oidc-reverse-proxy-gateway</loc>
+<lastmod>2026-12-29T00:00:00.000Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.loadstartech.com/projects/subscription-management</loc>
+<lastmod>2022-06-17T00:00:00.000Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.7</priority>
 </url>
 </urlset>
